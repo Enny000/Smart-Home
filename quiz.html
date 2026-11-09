@@ -3,9 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Smart Home | Quiz</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    
+    <header>
+        <div class="bg-slate-950 text-slate-200">
+            <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-2 text-xs">
+                <p>A little more comfort. A lot more control.</p>
+                <a class="font-medium text-white transition hover:text-sky-300" href="quiz.html">Find your smart-home style <span aria-hidden="true">&rarr;</span></a>
+            </div>
+        </div>
+
+        <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4" aria-label="Main navigation">
+            <a href="index.html" aria-label="Smart Home home page">
+                <img class="h-13 w-auto" src="./style/Smart Home Logo.png" alt="Smart Home">
+            </a>
+
+            <ul class="flex flex-wrap items-center gap-x-7 gap-y-2 text-sm font-medium text-slate-600">
+                <li><a class="text-blue-700" href="index.html" aria-current="page">Home</a></li>
+                <li><a class="transition hover:text-blue-700" href="#smartdevice.html">Smart devices</a></li>
+                <li><a class="transition hover:text-blue-700" href="#dataPrivacy.html">Data &amp; privacy</a></li>
+                <li><a class="transition hover:text-blue-700" href="#SafetyTips.html">Safety tips</a></li>
+            </ul>
+
+            <a href="quiz.html" class="rounded-full bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800">
+                Take the quiz <span aria-hidden="true"></span>
+            </a>
+        </nav>
+    </header>
+    <main class="bg-grey-100">
+        <section>
+            <div class="container mx-auto py-7">
+                <h1 class="text-2xl font-bold">Find your perfect smart home setup</h1>
+                <p> Answer a few quick questions and we'll recommend the right devices for your home.</p>
+                <div id="quiz">
+                    <div class="flex gap-3 items-center my-3 max-w">
+                        <h5 id="questionProgress">Question</h5>
+                        <div id="progress" class="flex bg-grey-100 rounded-full flex-grow ">
+                            <span class=""></span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl shadow shadow-sm max-w-xl">
+                        <h2 id="question">What would you like to improve first?</h2>
+                        <div id="choices" class="grid grid-cols-2 gap-3 my-3">
+                            <button class="py-4 rounded-3xl border border-grey-100 flex"></button>
+                        </div>
+                        <button id="submit">Continue</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./main.js"></script>
 </body>
 </html>
