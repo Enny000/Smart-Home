@@ -1,11 +1,163 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Learn what smart devices collect, how UK data protection works and how to protect your privacy.">
+    <title>Smart Home | Data &amp; Privacy</title>
+    <link rel="shortcut icon" href="./style/FAVICON.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    
+<body class="flex min-h-screen flex-col bg-white text-sky-950">
+    <header>
+        <div class="bg-sky-950 text-white">
+            <div class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-2 text-xs">
+                <p>A little more comfort. A lot more control.</p>
+                <a class="font-semibold hover:underline" href="quiz.html">Find your smart-home style <span aria-hidden="true">&rarr;</span></a>
+            </div>
+        </div>
+
+        <nav class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-4 px-5 py-4" aria-label="Main navigation">
+            <a href="index.html">
+                <img class="h-12 w-auto" src="./style/Smart Home Logo.png" alt="Smart Home">
+            </a>
+
+            <ul class="order-last flex flex-wrap gap-x-5 gap-y-2 w-full text-xs font-bold uppercase tracking-wide md:order-none md:w-auto">
+                <li>
+                    <a class="hover:text-blue-700" href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a class="hover:text-blue-700" href="smartdevice.html">Smart devices</a>
+                </li>
+
+                <li>
+                    <a class="text-blue-700" href="dataPrivacy.html" aria-current="page">Data &amp; privacy</a>
+                </li>
+
+                <li>
+                    <a class="hover:text-blue-700" href="SafetyTips.html">Safety tips</a>
+                </li>
+            </ul>
+
+            <a href="quiz.html" class="rounded-md bg-gray-100 px-5 py-2.5 text-sm font-semibold hover:bg-blue-100">Take the quiz</a>
+        </nav>
+    </header>
+
+    <main class="w-full flex-1 pb-12">
+        <section class="mx-auto max-w-7xl bg-sky-100 px-5 py-10 text-center">
+            <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Data &amp; privacy</h1>
+            <p class="mx-auto mt-3 max-w-lg text-sm leading-6 text-slate-700">
+                Find out what smart devices can learn about you and how to keep your information private.
+            </p>
+        </section>
+
+        <div class="mx-auto max-w-5xl px-5">
+            <section class="mt-8 sm:mt-10" aria-labelledby="data-title">
+                <h2 id="data-title" class="text-2xl font-bold tracking-tight">What do smart devices know about you?</h2>
+
+                <div class="mt-4 grid gap-4 sm:grid-cols-2">
+                    <div class="border-t border-slate-200 pt-4">
+                        <h3 class="text-lg font-bold">Personal data</h3>
+                        <p class="mt-2 text-sm leading-6 text-slate-700">
+                            Personal data is information that can identify you. Your name, a photo of your face, or a recording that people can recognise as your voice can all be personal data. A video doorbell can record the faces of people who visit your home.
+                        </p>
+                    </div>
+
+                    <div class="border-t border-slate-200 pt-4">
+                        <h3 class="text-lg font-bold">Privacy</h3>
+                        <p class="mt-2 text-sm leading-6 text-slate-700">
+                            Privacy is about who can see or use information about you. Some smart speakers save your voice requests. In the app, you may be able to see what was saved and choose how long it stays there.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mt-8 bg-sky-50 p-5 sm:mt-10 sm:p-8" aria-labelledby="act-title">
+                <div class="grid gap-6 sm:grid-cols-2">
+                    <div>
+                        <h2 id="act-title" class="text-2xl font-bold tracking-tight">The Data Protection Act 2018</h2>
+                        <p class="mt-3 text-sm leading-6 text-slate-700">
+                            This UK law works alongside the UK GDPR to set rules for how companies, schools and other organisations use personal data. They must:
+                        </p>
+
+                        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-700">
+                            <li>Use your data fairly and have a reason the law allows.</li>
+                            <li>Tell you what they collect and why.</li>
+                            <li>Collect only what they need and keep it only as long as they need it.</li>
+                            <li>Keep your information safe and correct mistakes when needed.</li>
+                        </ul>
+                    </div>
+
+                    <div class="border-t border-sky-200 pt-5 sm:border-t-0 sm:border-l sm:pt-0 sm:pl-6">
+                        <h3 class="text-lg font-bold">Your rights</h3>
+                        <p class="mt-2 text-sm leading-6 text-slate-700">You can ask an organisation to:</p>
+
+                        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-slate-700">
+                            <li>Show you what personal data it has about you.</li>
+                            <li>Fix information it has got wrong.</li>
+                            <li>Delete your information in some situations.</li>
+                        </ul>
+
+                        <p class="mt-3 text-sm leading-6 text-slate-700">
+                            A trusted adult can help you make a request.
+                        </p>
+                    </div>
+                </div>
+
+                <a class="mt-5 inline-block text-sm font-semibold text-blue-700 underline hover:text-blue-900" href="https://www.gov.uk/data-protection/the-data-protection-act">
+                    Read about UK data protection on GOV.UK
+                </a>
+            </section>
+
+            <section class="mt-8 sm:mt-10" aria-labelledby="tips-title">
+                <h2 id="tips-title" class="text-2xl font-bold tracking-tight">Before you tap “Allow”</h2>
+
+                <ul class="mt-4 grid gap-4 sm:grid-cols-3">
+                    <li class="border-t border-slate-200 pt-4">
+                        <h3 class="font-bold">Ask why it needs access</h3>
+                        <p class="mt-2 text-sm leading-6 text-slate-700">If an app asks to see where you are, check which feature needs your location.</p>
+                    </li>
+
+                    <li class="border-t border-slate-200 pt-4">
+                        <h3 class="font-bold">Check what gets saved</h3>
+                        <p class="mt-2 text-sm leading-6 text-slate-700">Look in the privacy settings for saved recordings and options to delete them.</p>
+                    </li>
+
+                    <li class="border-t border-slate-200 pt-4">
+                        <h3 class="font-bold">Ask for help if you’re unsure</h3>
+                        <p class="mt-2 text-sm leading-6 text-slate-700">Go through the settings with a trusted adult, especially on a device your family shares.</p>
+                    </li>
+                </ul>
+
+                <a class="mt-4 inline-block text-sm font-semibold text-blue-700 underline hover:text-blue-900" href="https://ico.org.uk/for-the-public/the-children-s-code-and-children-s-online-privacy/">
+                    Read the ICO’s guide to children’s online privacy
+                </a>
+            </section>
+
+            <section class="mt-8 bg-gray-100 p-5 sm:mt-10 sm:p-6" aria-labelledby="check-title">
+                <h2 id="check-title" class="text-xl font-bold">Quick check</h2>
+                <p class="mt-2 text-sm leading-6 text-slate-700">
+                    A smart bulb app asks to see all the contacts on your phone. What could you do?
+                </p>
+
+                <details class="mt-3 text-sm">
+                    <summary class="w-fit cursor-pointer font-semibold text-blue-700 underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                        Show the answer
+                    </summary>
+                    <p class="mt-2 leading-6 text-slate-700">
+                        Choose “Don’t allow” if the app gives you that option. If you’re unsure, ask a trusted adult to help you check why the app wants access to your contacts.
+                    </p>
+                </details>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-sky-950 text-white">
+        <div class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-3 px-5 py-6 text-sm">
+            <p>&copy; 2026 Smart Home</p>
+            <a class="font-semibold hover:underline" href="quiz.html">Take the quiz <span aria-hidden="true">&rarr;</span></a>
+        </div>
+    </footer>
 </body>
 </html>
