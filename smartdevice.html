@@ -1,11 +1,211 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Explore common smart home devices and learn what each one does.">
+    <title>Smart Home | Smart Devices</title>
+    <link rel="shortcut icon" href="./style/FAVICON.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <h2>Smart Device Page</h2>
+<body class="flex min-h-screen flex-col bg-white text-sky-950">
+    <header>
+        <div class="bg-sky-950 text-white">
+            <div class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-2 text-xs">
+                <p>A little more comfort. A lot more control.</p>
+                <a class="font-semibold hover:underline" href="quiz.html">Find your smart-home style <span aria-hidden="true">&rarr;</span></a>
+            </div>
+        </div>
+
+        <nav class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-4 px-5 py-4" aria-label="Main navigation">
+            <a href="index.html">
+                <img class="h-12 w-auto" src="./style/Smart Home Logo.png" alt="Smart Home">
+            </a>
+
+            <ul class="order-last flex flex-wrap gap-x-5 gap-y-2 w-full text-xs font-bold uppercase tracking-wide md:order-none md:w-auto">
+                <li>
+                    <a class="hover:text-blue-700" href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a class="text-blue-700" href="smartdevice.html" aria-current="page">Smart devices</a>
+                </li>
+
+                <li>
+                    <a class="hover:text-blue-700" href="dataPrivacy.html">Data &amp; privacy</a>
+                </li>
+
+                <li>
+                    <a class="hover:text-blue-700" href="SafetyTips.html">Safety tips</a>
+                </li>
+            </ul>
+
+            <a href="quiz.html" class="rounded-full bg-gray-100 px-5 py-2.5 text-sm font-semibold hover:bg-blue-100">Take the quiz</a>
+        </nav>
+    </header>
+
+    <main class="mx-auto w-full max-w-5xl flex-1 px-5 pt-4 pb-12">
+        <section class="rounded-2xl bg-linear-135 from-gray-100 via-gray-200 to-gray-100 px-6 py-8 sm:px-10">
+            <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Smart devices</h1>
+            <p class="mt-3 max-w-xl text-slate-600">Choose a device to see what it does and how you might use it at home.</p>
+        </section>
+
+        <section class="mt-8 max-w-3xl" aria-labelledby="devices-title">
+            <h2 id="devices-title" class="text-2xl font-bold tracking-tight">Explore devices</h2>
+
+            <ul class="mt-4 space-y-3">
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Smart light bulbs
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                Smart bulbs let you turn lights on or off, dim them, or change their colour from an app. You can set the hallway lights to come on in the evening and turn off at bedtime.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Smart plugs
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A smart plug fits into a wall socket and lets you control power to a device plugged into it. Use it to set a timer for a lamp or turn a fan off from your phone.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Smart thermostats
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A smart thermostat controls your heating or cooling. You can change the temperature from your phone or set a schedule so your home is warm when you get back.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Video doorbells
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A video doorbell sends a notification when someone rings it. You can see and speak to the visitor through an app, even if you are away from home.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Smart security cameras
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A smart camera lets you check a live feed from your phone. Some models can send a motion alert or save a short recording, depending on their settings and storage.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Smart speakers
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A smart speaker responds to voice commands. You can play music, set a kitchen timer, or turn off compatible lights by asking aloud.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Smart home hubs
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A smart hub brings compatible devices together so they can work as a group. For example, a motion sensor can tell the hub to turn on a hallway light when you walk past.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Robot vacuums
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A robot vacuum moves around your home and cleans the floor on its own. Many models let you schedule a clean or choose which room to vacuum from an app.
+                            </p>
+                        </details>
+                    </li>
+
+                    <li>
+                        <details class="group rounded-2xl border border-slate-200 bg-white open:border-blue-200">
+                            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 font-semibold hover:bg-blue-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 [&::-webkit-details-marker]:hidden">
+                                Smart locks
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-blue-50 text-lg text-blue-700" aria-hidden="true">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:inline">&minus;</span>
+                                </span>
+                            </summary>
+
+                            <p class="px-5 pb-5 text-sm leading-6 text-slate-600 sm:text-base">
+                                A smart lock can let you unlock a door with an app or a keypad. Some models let you give a guest a temporary code so you can decide when it works.
+                            </p>
+                        </details>
+                    </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="bg-sky-950 text-white">
+        <div class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-3 px-5 py-6 text-sm">
+            <p>&copy; 2026 Smart Home</p>
+            <a class="font-semibold hover:underline" href="quiz.html">Take the quiz <span aria-hidden="true">&rarr;</span></a>
+        </div>
+    </footer>
 </body>
 </html>

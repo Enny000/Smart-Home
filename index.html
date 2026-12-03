@@ -1,164 +1,186 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Learn how smart home devices work and how to use them safely.">
     <title>Smart Home</title>
+    <link rel="shortcut icon" href="./style/FAVICON.png" type="image/x-icon">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-white text-slate-900 antialiased">
+<body class="bg-white text-sky-950">
     <header>
-        <div class="bg-slate-950 text-slate-200">
-            <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-2 text-xs">
+        <div class="bg-sky-950 text-white">
+            <div class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-5 py-2 text-xs">
                 <p>A little more comfort. A lot more control.</p>
-                <a class="font-medium text-white transition hover:text-sky-300" href="quiz.html">Find your smart-home style <span aria-hidden="true">&rarr;</span></a>
+                <a class="font-semibold hover:underline" href="quiz.html">Find your smart-home style <span aria-hidden="true">&rarr;</span></a>
             </div>
         </div>
 
-        <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-4" aria-label="Main navigation">
-            <a href="index.html" aria-label="Smart Home home page">
-                <img class="h-13 w-auto" src="./style/Smart Home Logo.png" alt="Smart Home">
+        <nav class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-4 px-5 py-4" aria-label="Main navigation">
+            <a href="index.html">
+                <img class="h-12 w-auto" src="./style/Smart Home Logo.png" alt="Smart Home">
             </a>
 
-            <ul class="flex flex-wrap items-center gap-x-7 gap-y-2 text-sm font-medium text-slate-600">
-                <li><a class="text-blue-700" href="index.html" aria-current="page">Home</a></li>
-                <li><a class="transition hover:text-blue-700" href="#smartdevice.html">Smart devices</a></li>
-                <li><a class="transition hover:text-blue-700" href="#dataPrivacy.html">Data &amp; privacy</a></li>
-                <li><a class="transition hover:text-blue-700" href="#SafetyTips.html">Safety tips</a></li>
+            <ul class="order-last flex flex-wrap gap-x-5 gap-y-2 w-full text-xs font-bold uppercase tracking-wide md:order-none md:w-auto">
+                <li>
+                    <a class="text-blue-700" href="index.html" aria-current="page">Home</a>
+                </li>
+
+                <li>
+                    <a class="hover:text-blue-700" href="smartdevice.html">Smart devices</a>
+                </li>
+
+                <li>
+                    <a class="hover:text-blue-700" href="dataPrivacy.html">Data &amp; privacy</a>
+                </li>
+
+                <li>
+                    <a class="hover:text-blue-700" href="SafetyTips.html">Safety tips</a>
+                </li>
             </ul>
 
-            <a href="quiz.html" class="rounded-full bg-blue-700 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-blue-800">
-                Take the quiz <span aria-hidden="true"></span>
-            </a>
+            <a href="quiz.html" class="rounded-full bg-gray-100 px-5 py-2.5 text-sm font-semibold hover:bg-blue-100">Take the quiz</a>
         </nav>
     </header>
 
     <main>
-        <section class="mx-auto max-w-6xl px-5 pt-2" aria-labelledby="hero-title">
-            <div class="relative isolate overflow-hidden rounded-3xl bg-slate-100 px-7 py-12 sm:px-12 lg:px-16 lg:py-16">
-                <div class="absolute -right-20 -top-32 -z-10 h-96 w-96 rounded-full bg-blue-100/80 blur-3xl"></div>
-                <div class="absolute -bottom-40 right-1/3 -z-10 h-80 w-80 rounded-full bg-cyan-100/70 blur-3xl"></div>
-                <div class="grid items-center gap-12 lg:grid-cols-2">
-                    <div class="max-w-xl">
-                        <p class="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-blue-700">A better-connected home</p>
-                        <h1 id="hero-title" class="text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">
-                            Make your home work <span class="text-blue-700">smarter.</span>
-                        </h1>
-                        <p class="mt-5 max-w-lg text-base leading-7 text-slate-600 sm:text-lg">
-                            From helpful gadgets to stronger privacy, get to know the technology that makes everyday life easier.
-                        </p>
-                        <div class="mt-8 flex flex-wrap items-center gap-4">
-                            <a href="smartdevice.html" class="rounded-full bg-blue-700 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-700/20 transition hover:bg-blue-800">
-                                Explore smart devices <span aria-hidden="true">&rarr;</span>
-                            </a>
-                            <a href="SafetyTips.html" class="rounded-full px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700">
-                                Stay safe at home
-                            </a>
-                        </div>
-                    </div>
+        <section class="mx-auto max-w-6xl px-5 mt-4">
+            <div class="grid items-center gap-6 bg-linear-135 from-gray-100 via-gray-200 to-gray-100 px-6 py-8 sm:px-10 md:grid-cols-2 md:min-h-96 lg:px-16">
+                <div>
+                    <p class="text-xs uppercase font-bold tracking-widest text-blue-700">A better-connected home</p>
+                    <h1 class="mt-3 max-w-md text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
+                        Make your home work smarter
+                    </h1>
+                    <p class="mt-3 text-sm text-slate-600">Explore the devices that make everyday life easier.</p>
+                    <a href="#categories" class="mt-6 inline-block rounded-full bg-white px-6 py-3 text-sm font-bold hover:bg-blue-100">
+                        Explore categories <span aria-hidden="true">&rsaquo;</span>
+                    </a>
+                </div>
 
-                    <div class="relative mx-auto w-full max-w-md" aria-label="Illustration of connected smart home devices">
-                        <div class="absolute inset-8 rounded-full bg-blue-200/50 blur-2xl"></div>
-                        <div class="relative rounded-3xl border border-white/80 bg-white/80 p-5 shadow-2xl shadow-slate-300/60 backdrop-blur">
-                            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
-                                <div>
-                                    <p class="text-xs font-medium text-slate-500">YOUR HOME</p>
-                                    <p class="mt-1 text-lg font-bold text-slate-900">Everything, in sync.</p>
-                                </div>
-                                <span class="flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700">
-                                    <span class="h-2 w-2 rounded-full bg-emerald-500"></span> Connected
-                                </span>
-                            </div>
-
-                            <div class="mt-4 grid grid-cols-2 gap-3">
-                                <div class="rounded-2xl bg-slate-50 p-4">
-                                    <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-xl" aria-hidden="true">☀</div>
-                                    <p class="mt-4 text-sm font-semibold text-slate-800">Living room</p>
-                                    <p class="mt-1 text-xs text-slate-500">Lights are on</p>
-                                </div>
-                                <div class="rounded-2xl bg-slate-50 p-4">
-                                    <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-100 text-xl" aria-hidden="true">⌂</div>
-                                    <p class="mt-4 text-sm font-semibold text-slate-800">Front door</p>
-                                    <p class="mt-1 text-xs text-slate-500">All secure</p>
-                                </div>
-                                <div class="col-span-2 flex items-center justify-between rounded-2xl bg-blue-700 p-4 text-white">
-                                    <div>
-                                        <p class="text-xs text-blue-100">A GOOD PLACE TO START</p>
-                                        <p class="mt-1 text-sm font-semibold">Discover what your devices can do</p>
-                                    </div>
-                                    <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/15 text-xl" aria-hidden="true">&rarr;</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="absolute -bottom-5 -left-5 hidden rounded-2xl border border-slate-100 bg-white px-4 py-3 shadow-lg sm:block">
-                            <p class="text-xs font-semibold text-slate-800">Small devices, big difference</p>
-                            <p class="mt-1 text-xs text-slate-500">Make technology work for you.</p>
-                        </div>
-                    </div>
+                <div class="aspect-[3/2] w-full overflow-hidden rounded-xl border border-dashed border-slate-400/60 bg-white/25">
+                    <!-- <img class="h-full w-full object-contain" src="./style/hero.png" alt="Smart home devices"> -->
                 </div>
             </div>
         </section>
 
-        <section id="smartdevice" class="mx-auto max-w-6xl px-5 py-16 sm:py-20" aria-labelledby="categories-title">
-            <div class="mx-auto mb-9 max-w-xl text-center">
-                <p class="text-xs font-bold uppercase tracking-[0.2em] text-blue-700">Start exploring</p>
-                <h2 id="categories-title" class="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Your home, one smart idea at a time</h2>
-                <p class="mt-3 leading-7 text-slate-600">Get the essentials in a few simple steps. No tech expertise needed.</p>
-            </div>
+        <section id="categories" class="mt-12 sm:mt-16" aria-labelledby="categories-title">
+            <h2 id="categories-title" class="text-center text-2xl font-bold tracking-tight sm:text-3xl">Browse by category</h2>
 
-            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-                <a href="smartdevice.html" class="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-slate-200/60">
-                    <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-2xl text-blue-700" aria-hidden="true">⌂</span>
-                    <h3 class="mt-5 text-lg font-bold text-slate-900">Smart devices</h3>
-                    <p class="mt-2 text-sm leading-6 text-slate-600">Meet the helpful gadgets that make a home feel connected.</p>
-                    <span class="mt-5 inline-block text-sm font-semibold text-blue-700 group-hover:underline">Get to know them <span aria-hidden="true">&rarr;</span></span>
-                </a>
+            <div class="mt-5 overflow-x-auto px-5 pb-2" tabindex="0" role="region" aria-labelledby="categories-title">
+                <ul class="mx-auto flex w-max gap-3 text-center text-sm font-semibold">
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/audio-visual.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Audio visual</p>
+                    </li>
 
-                <a href="dataPrivacy.html" class="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-slate-200/60">
-                    <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-cyan-50 text-2xl text-cyan-700" aria-hidden="true">◈</span>
-                    <h3 class="mt-5 text-lg font-bold text-slate-900">Data &amp; privacy</h3>
-                    <p class="mt-2 text-sm leading-6 text-slate-600">Understand what devices collect and how to protect your info.</p>
-                    <span class="mt-5 inline-block text-sm font-semibold text-blue-700 group-hover:underline">Keep your data yours <span aria-hidden="true">&rarr;</span></span>
-                </a>
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/appliances.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Smart appliances</p>
+                    </li>
 
-                <a href="SafetyTips.html" class="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-slate-200/60">
-                    <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-2xl text-emerald-700" aria-hidden="true">✓</span>
-                    <h3 class="mt-5 text-lg font-bold text-slate-900">Safety tips</h3>
-                    <p class="mt-2 text-sm leading-6 text-slate-600">Simple habits to help keep your connected home secure.</p>
-                    <span class="mt-5 inline-block text-sm font-semibold text-blue-700 group-hover:underline">Feel safer online <span aria-hidden="true">&rarr;</span></span>
-                </a>
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/air-conditioning.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Air conditioning</p>
+                    </li>
 
-                <a href="quiz.html" class="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-blue-200 hover:shadow-xl hover:shadow-slate-200/60">
-                    <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-violet-50 text-2xl text-violet-700" aria-hidden="true">?</span>
-                    <h3 class="mt-5 text-lg font-bold text-slate-900">Take the quiz</h3>
-                    <p class="mt-2 text-sm leading-6 text-slate-600">Test what you know and find your next smart-home step.</p>
-                    <span class="mt-5 inline-block text-sm font-semibold text-blue-700 group-hover:underline">Give it a try <span aria-hidden="true">&rarr;</span></span>
-                </a>
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/energy.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Smart energy</p>
+                    </li>
+
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/hubs.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Smart hubs</p>
+                    </li>
+
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/doorbells.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Video doorbells</p>
+                    </li>
+
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/lighting.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Smart lighting</p>
+                    </li>
+
+                    <li class="w-32 lg:w-36">
+                        <div class="aspect-[3/2] overflow-hidden rounded-2xl bg-gray-100">
+                            <!-- <img class="h-full w-full object-contain" src="./style/electronics.png" alt=""> -->
+                        </div>
+                        <p class="mt-2">Smart electronics</p>
+                    </li>
+                </ul>
             </div>
         </section>
 
-        <section class="border-y border-slate-100 bg-slate-50">
-            <div class="mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:grid-cols-3 sm:py-12">
+        <section class="mx-auto max-w-5xl grid gap-4 px-5 mt-10 md:grid-cols-2" aria-label="Featured devices">
+            <div class="grid grid-cols-2 items-center gap-3 min-h-48 rounded-2xl bg-gray-100 p-5 sm:p-7">
                 <div>
-                    <p class="font-bold text-slate-900">Made easy to understand</p>
-                    <p class="mt-1 text-sm leading-6 text-slate-600">Clear explanations, without the complicated jargon.</p>
+                    <p class="text-xs uppercase font-bold tracking-wide text-blue-700">Smart lighting</p>
+                    <h2 class="mt-2 text-xl font-bold leading-tight tracking-tight sm:text-2xl">Light your home your way</h2>
+                    <a href="smartdevice.html" class="mt-4 inline-block text-sm font-semibold text-blue-700 underline">Explore smart devices</a>
                 </div>
+
+                <div class="aspect-square w-full max-w-48 justify-self-end overflow-hidden rounded-xl border border-dashed border-slate-400/60 bg-white/25">
+                    <!-- <img class="h-full w-full object-contain" src="./style/smart-lamp.png" alt="Smart lamp and dimmer"> -->
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 items-center gap-3 min-h-48 rounded-2xl bg-zinc-100 p-5 sm:p-7">
                 <div>
-                    <p class="font-bold text-slate-900">Privacy comes first</p>
-                    <p class="mt-1 text-sm leading-6 text-slate-600">Learn how to make thoughtful choices about your data.</p>
+                    <p class="text-xs uppercase font-bold tracking-wide text-blue-700">Home security</p>
+                    <h2 class="mt-2 text-xl font-bold leading-tight tracking-tight sm:text-2xl">Keep an eye on your home</h2>
+                    <a href="SafetyTips.html" class="mt-4 inline-block text-sm font-semibold text-blue-700 underline">Read the safety tips</a>
                 </div>
-                <div>
-                    <p class="font-bold text-slate-900">A safer smart home</p>
-                    <p class="mt-1 text-sm leading-6 text-slate-600">Practical tips help you stay in control of your devices.</p>
+
+                <div class="aspect-square w-full max-w-48 justify-self-end overflow-hidden rounded-xl border border-dashed border-slate-400/60 bg-white/25">
+                    <!-- <img class="h-full w-full object-contain" src="./style/security-camera.png" alt="Home security camera"> -->
                 </div>
+            </div>
+        </section>
+
+        <section class="mx-auto max-w-5xl px-5 my-12" aria-labelledby="guides-title">
+            <h2 id="guides-title" class="text-center text-2xl font-bold tracking-tight sm:text-3xl">Smart home guides</h2>
+
+            <div class="grid gap-4 mt-5 sm:grid-cols-3">
+                <a href="smartdevice.html" class="rounded-2xl bg-gray-100 p-5 hover:bg-blue-50">
+                    <h3 class="font-bold">Smart devices</h3>
+                    <p class="mt-1 text-sm text-slate-600">Get to know the gadgets that connect your home.</p>
+                </a>
+
+                <a href="dataPrivacy.html" class="rounded-2xl bg-gray-100 p-5 hover:bg-blue-50">
+                    <h3 class="font-bold">Data &amp; privacy</h3>
+                    <p class="mt-1 text-sm text-slate-600">Find out what your devices collect.</p>
+                </a>
+
+                <a href="SafetyTips.html" class="rounded-2xl bg-gray-100 p-5 hover:bg-blue-50">
+                    <h3 class="font-bold">Safety tips</h3>
+                    <p class="mt-1 text-sm text-slate-600">Build habits that help keep your home secure.</p>
+                </a>
             </div>
         </section>
     </main>
 
-    <footer class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-6 text-sm text-slate-500">
-        <p>&copy; 2026 Smart Home. Learn smart. Live comfortably.</p>
-        <a class="font-medium text-blue-700 transition hover:text-blue-900" href="quiz.html">Ready to get started? Take the quiz <span aria-hidden="true">&rarr;</span></a>
+    <footer class="bg-sky-950 text-white">
+        <div class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-3 px-5 py-6 text-sm">
+            <p>&copy; 2026 Smart Home</p>
+            <a class="font-semibold hover:underline" href="quiz.html">Take the quiz <span aria-hidden="true">&rarr;</span></a>
+        </div>
     </footer>
 </body>
 </html>
