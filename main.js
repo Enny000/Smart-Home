@@ -47,11 +47,10 @@ function start() {
   }
 }
 
-_("#submit").addEventListener("click", e => {
-  const percent = (((questionindex + 1) / QUESTIONS.length)*100)
-  if(percent <= 100) progressBar.style.width = (percent)+"%"
+_("#submit").addEventListener("click", e => { 
+  // It's a call back function (Event)
   if(questionindex === QUESTIONS.length - 1) {
-    
+    return
   } 
   questionindex += 1
   start()
